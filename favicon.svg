@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+    <clipPath id="corner"><rect width="512" height="512" rx="96"/></clipPath>
+    <g clip-path="url(#corner)">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#13304f"/>
+      <stop offset="0.62" stop-color="#0b1a2e"/>
+      <stop offset="1" stop-color="#030810"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="0.78" cy="0.2" r="0.35">
+      <stop offset="0" stop-color="#8fb4dc" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#8fb4dc" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2bb3c2" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#2bb3c2" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#sky)"/>
+  <rect width="512" height="512" fill="url(#moon)"/>
+  <g fill="#f2b45c" opacity="0.7">
+    <circle cx="70" cy="420" r="5"/><circle cx="130" cy="428" r="4"/>
+    <circle cx="390" cy="424" r="4"/><circle cx="450" cy="418" r="5"/>
+  </g>
+  <circle cx="320" cy="430" r="4" fill="#c8372e" opacity="0.8"/></g>
+    <g transform="translate(-38 -38) scale(1.15)">
+  <rect x="168" y="76" width="176" height="360" rx="34" fill="#071020"/>
+  <rect x="168" y="76" width="176" height="360" rx="34" fill="none" stroke="#2bb3c2" stroke-width="18"/>
+  <path d="M232 112h48" stroke="#2bb3c2" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="256" cy="232" r="34" fill="#f2b45c"/>
+  <path d="M240 252h32l14 84h-60z" fill="#f2b45c"/>
+  <path d="M232 396h48" stroke="#55657d" stroke-width="10" stroke-linecap="round"/></g>
+  </svg>
