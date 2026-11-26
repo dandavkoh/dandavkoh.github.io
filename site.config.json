@@ -1,0 +1,36 @@
+{
+  "site": {
+    "title": "Apps und Spiele"
+  },
+  "provider": {
+    "name": "Daniel Kohsyk",
+    "address": [
+      "Öhmdweg 15",
+      "78269 Volkertshausen",
+      "Deutschland"
+    ],
+    "email": "daniel.kohsyk@web.de"
+  },
+  "adsTxt": [
+    "google.com, pub-4525066301739274, DIRECT, f08c47fec0942fa0"
+  ],
+  "apps": [
+    {
+      "id": "lockscreen",
+      "name": "Lockscreen – The Voss Files",
+      "description": {
+        "de": "Ein düsteres Krimi-Rätselspiel ab 16 Jahren: Durchsuche fremde Handys und finde selbst die Wahrheit.",
+        "en": "A dark crime puzzle game for ages 16 and up: search other people’s phones and find the truth yourself."
+      },
+      "links": [
+        {
+          "label": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=alinak.lockscreen.app"
+        }
+      ]
+    }
+  ],
+  "redirects": {
+    "privacy.html": "lockscreen/privacy.html"
+  }
+}
