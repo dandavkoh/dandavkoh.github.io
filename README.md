@@ -6,14 +6,13 @@ Kleine Website für alle Apps und Spiele: je App eine eigene Seite mit Datenschu
 
 | Datei / Ordner | Was | Woher |
 |---|---|---|
-| `site.config.json` | **Einstellungen:** Titel, Anbieter (Impressum), Zeilen für `app-ads.txt`, Liste der Apps (ID, Name, Beschreibung DE/EN, Links), Weiterleitungen alter Adressen | von Hand |
+| `site.config.json` | **Einstellungen:** Titel, Anbieter (Impressum), Zeilen für `app-ads.txt`, Liste der Apps (ID, Name, Beschreibung DE/EN, Links), bei Bedarf Weiterleitungen (`redirects`) | von Hand |
 | `build.mjs` | baut aus den Einstellungen die Seiten unten | – |
 | `index.html` | Startseite mit allen Apps | `build.mjs` |
 | `impressum.html` | Impressum, gilt für alle Apps | `build.mjs` |
 | `app-ads.txt` | eine Zeile je Werbekonto, gilt für alle Apps | `build.mjs` |
 | `<app-id>/index.html` | Seite der App | `build.mjs` |
 | `<app-id>/privacy.html` | Datenschutzerklärung der App | **aus dem Projekt der App**, z. B. Lockscreen: `npm run site -- ..\dandavkoh.github.io` |
-| `privacy.html` | Weiterleitung auf `lockscreen/privacy.html` (alte Adresse) | `build.mjs` |
 
 ## Adressen für Stores und AdMob
 

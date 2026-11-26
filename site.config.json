@@ -30,7 +30,5 @@
       ]
     }
   ],
-  "redirects": {
-    "privacy.html": "lockscreen/privacy.html"
-  }
+  "redirects": {}
 }
